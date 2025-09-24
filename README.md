@@ -1,0 +1,1 @@
+# Defender-KQL-s
